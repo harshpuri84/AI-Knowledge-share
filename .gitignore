@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Node and tooling
+node_modules
+dist
+build
+.cache
+coverage
+npm-debug.log*
+yarn-error.log*
+
+# Python and notebooks
+.venv
+venv
+.ipynb_checkpoints
+__pycache__
+
+# Editors
+.vscode
+.idea
+
+# Env and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary
+tmp
+temp
